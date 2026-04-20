@@ -6,7 +6,7 @@
 - Usually recording a dataset involves saving hundreds of sound files, and meticulously copying their filenames along with a transcript of the words spoken into a metadata.csv file.
 - This tool takes any metadata.csv file as input, prompting the user to record each phrase one at a time, and then saves it under its specified filename.  In the example metadata.csv below, files will be saved to `1.wav`, `2.wav`, `3.wav`, etc.
 - The provided `metadata.csv` file is AI generated.  You may get better voice models if you use a `metadata.csv` file from an academic public domain dataset.
-- I like to inclde proper names and phrases I will be using in my application in my `metadata.csv` file.  While having them present in the dataset doesn't guarantee that training will produce a model that will pronounce them properly, it will make them sound very natural once appropriate [pronunciation rules](docs/altering_pronunciation.md) are set up. 
+- I like to include proper names and phrases I will be using in my application in my `metadata.csv` file.  While having them present in the dataset doesn't guarantee that training will produce a model that will pronounce them properly, it will make them sound very natural once appropriate [pronunciation rules](../docs/altering_pronunciation.md) are set up. 
 
 ![image](https://github.com/user-attachments/assets/8432d26d-6612-4fd6-8a44-ff8831c12867)
 
